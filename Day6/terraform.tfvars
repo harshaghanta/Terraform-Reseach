@@ -1,0 +1,1 @@
+ami_value = "ami-0c55b159cbfafe1f0"
